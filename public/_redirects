@@ -1,3 +1,7 @@
+# Straight to the final article in one hop. Must stay above the splat rule
+# below: the first matching rule wins.
+/resources/insights/future-fractional-cmo-operating-builder /insights/marketing-manager-vs-fractional-cmo/ 301
+/resources/insights/future-fractional-cmo-operating-builder/ /insights/marketing-manager-vs-fractional-cmo/ 301
 /resources/insights/* /insights/:splat 301
 /privacypolicy /privacy-policy/ 301
 

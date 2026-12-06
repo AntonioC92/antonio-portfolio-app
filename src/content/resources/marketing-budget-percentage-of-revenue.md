@@ -50,7 +50,7 @@ Once the target CAC is set, the budget follows from it: divide the number of cus
 
 I have seen this play out directly. My [Dublin Beer Festival](/case-studies/dublin-beer-festival.html) campaign ran on a tight ROAS target rather than a fixed percentage of ticket revenue, and it sold 3,971 tickets at 15.5x return.
 
-My Jobbio campaign worked the same way from the demand side. Holding cost per lead to a set, scalable number generated 60 registrations and [€135K](/case-studies/jobbio-career-fair.html) in attributed revenue, all planned from the target cost rather than a fixed spending line.
+My Jobbio campaign worked the same way from the demand side. Holding cost per lead to a set, scalable number generated 60 registrations and [€135K](/case-studies/jobbio-career-fair.html) in attributed revenue, all planned from the target cost rather than a fixed spending line. The [Gates Coaching Group](/case-studies/gates-coaching-group) campaign, delivered with Streetwise Consultancy, also held its budget to cost per lead targets.
 
 ## Growth stage changes the math
 

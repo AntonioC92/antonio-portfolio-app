@@ -42,7 +42,7 @@ Reporting closes the loop. Revenue from closed deals is attached back to the fir
 
 ## Where AI agents now fit in the role
 
-AI agents have become part of the brief. A consultant now decides which steps an agent can run on its own, such as enrichment, first-draft emails or spend reconciliation, and which steps need a person to approve the output before it reaches a lead or a budget.
+AI agents have become part of the brief. A consultant now decides which steps an agent can run on its own, such as enrichment, first-draft emails or [spend reconciliation](/insights/ai-agent-spend-reconciliation), and which steps need a person to approve the output before it reaches a lead or a budget.
 
 Adoption is already broad. HubSpot's [State of Marketing](https://blog.hubspot.com/marketing/inbound-marketing-data) report, based on more than 1,500 marketers, found 86.4 percent of marketing teams use AI in at least a few marketing areas. Using it inside a governed workflow is a different level of maturity.
 
@@ -64,7 +64,7 @@ The definitions in step two take the longest to agree and save the most rework l
 
 The role sits between strategy and build. A platform specialist knows one tool deeply and configures what they are asked to configure. A marketing automation consultant starts from the business process, chooses or keeps the tools that fit it, then builds and documents the system across them.
 
-Agencies often run the campaigns that feed the system. That work matters, and it depends on the plumbing underneath being correct, so the two roles work best together. I also run paid campaigns on LinkedIn, Google and Meta, which means the capture and the reporting are designed with the ad accounts in mind from day one.
+Agencies often run the campaigns that feed the system. That work matters, and it depends on the plumbing underneath being correct, so the two roles work best together. I also run paid campaigns on LinkedIn, Google and Meta, which means the capture and the reporting are designed with the ad accounts in mind from day one. The [Nineteenth Golf Club](/case-studies/nineteenth-golf-club) campaign, delivered with Streetwise Consultancy, is an example of Meta and Google working together.
 
 The practical test is the handover. After the engagement your team should be able to read why each workflow exists, change a threshold and add a form without breaking attribution.
 
