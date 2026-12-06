@@ -52,7 +52,7 @@ This order matters because a rushed audience upload from messy source data produ
 
 ## Using first-party data once you have it
 
-The immediate return on first-party data is sharper targeting: upload your customer list as a custom audience in Meta and Google, then build lookalikes off your best segments instead of your entire list. This alone often outperforms platform-only targeting, because the seed audience reflects real buying behavior.
+The immediate return on first-party data is sharper targeting: upload your customer list as a custom audience in Meta and Google, then build lookalikes off your best segments instead of your entire list. This alone often outperforms platform-only targeting, because the seed audience reflects real buying behavior. The [Chef's Office Academy](/case-studies/chefs-office-academy) campaign, delivered with Streetwise Consultancy, built its lookalike audience from early opt-ins.
 
 Segmentation is the second use case. Split your list by lifecycle stage, product interest, or self-reported intent from your zero-party fields, and route each segment into different messaging rather than one generic nurture sequence. Personalized follow-up converts better because it responds to something the customer actually told you.
 
