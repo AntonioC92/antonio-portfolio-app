@@ -63,7 +63,7 @@ export const caseStudies: CaseStudy[] = [
     badge: 'Performance Marketing · B2B Software · UK',
     title: 'UK B2B Software Company',
     description:
-      'Rebuilt the lead engine for a UK B2B software company: CRM workflows fixed, Meta relaunched around booked demos, and one booking signal counted once on every ad platform.',
+      'Rebuilt the lead engine for a UK B2B software company: CRM workflows fixed and Meta relaunched around booked demos.',
     channels: 'Meta',
     metrics: ['25.4% of Meta leads reached a booked demo after launch (from 15.7%)', 'About €177 per booked demo, new campaigns'],
     note: 'Early result · client name withheld',
