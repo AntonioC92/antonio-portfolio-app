@@ -108,15 +108,15 @@ const faqs = [
   {
     question: "What results have you delivered for clients?",
     answer:
-      "The Jobbio career fair made EUR 135,000 in revenue from EUR 30,000 of LinkedIn spend, about 4.5x return. The Beer Festival Dublin sold 3,971 tickets for EUR 72,000 in ticket revenue on EUR 4,639 of ad spend. Results depend on the market, offer and budget, so I never promise numbers.",
+      "Past work covers events, B2B software and ecommerce, including the Jobbio career fair and Beer Festival Dublin. Each case on the Work page sets out the channels and the outcome. Results depend on the market, offer and budget, so I never promise numbers.",
     // On-page version with case study links; the plain `answer` above feeds the FAQPage schema.
     display: (
       <>
-        The <a href="/case-studies/jobbio-career-fair">Jobbio career fair</a> made EUR 135,000 in
-        revenue from EUR 30,000 of LinkedIn spend, about 4.5x return. The{' '}
-        <a href="/case-studies/dublin-beer-festival">Beer Festival Dublin</a> sold 3,971 tickets for
-        EUR 72,000 in ticket revenue on EUR 4,639 of ad spend. Results depend on the market, offer and
-        budget, so I never promise numbers.
+        Past work covers events, B2B software and ecommerce, including the{' '}
+        <a href="/case-studies/jobbio-career-fair">Jobbio career fair</a> and{' '}
+        <a href="/case-studies/dublin-beer-festival">Beer Festival Dublin</a>. Each case on the{' '}
+        <a href="/work/">Work page</a> sets out the channels and the outcome. Results depend
+        on the market, offer and budget, so I never promise numbers.
       </>
     ),
   },
