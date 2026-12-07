@@ -76,7 +76,7 @@ function extractFaqFromBody(body: string): FaqPair[] {
   const stripMarkdown = (text: string): string =>
     text
       .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
-      .replace(/[*_`]/g, '')
+      .replace(/[*`]/g, '')
       .trim();
 
   const pairs: FaqPair[] = [];
@@ -121,7 +121,7 @@ function extractHowToFromBody(body: string): HowToBlock[] {
   const stripMarkdown = (text: string): string =>
     text
       .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
-      .replace(/[*_`]/g, '')
+      .replace(/[*`]/g, '')
       .trim();
 
   const blocks: HowToBlock[] = [];
