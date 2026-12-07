@@ -69,10 +69,10 @@ If this fails with an authorisation error (403), stop immediately and report tha
 Read all files in src/content/resources/ and extract the slug from each frontmatter block. List open remote branches:
 
 ```bash
-git ls-remote --heads origin 'blog/*'
+git ls-remote --heads origin 'blog/*' 'claude/blog/*'
 ```
 
-Treat any blog/* branch as covering its topic even if unmerged. Also read BLOG_TOPICS.md — any item marked [x] is done. Build a full list of covered topics to avoid duplicates.
+A topic is covered only if its article exists in src/content/resources/ on main, or a blog branch for it exists on origin right now. A deleted branch covers nothing, even if BLOG_TOPICS.md still shows its topic as [x] (Antonio, 7 Dec 2026). Topics under "Dropped" in BLOG_TOPICS.md are never built and never re-added. Build a full list of covered and dropped topics to avoid duplicates.
 
 Existing articles as of 2026-07-22:
 - automating-marketing-workflows (Automation & AI)

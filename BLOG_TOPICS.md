@@ -51,7 +51,6 @@ Mark `[x]` when written and committed. Add new topics at the bottom of each sect
 - [x] **What to ask a marketing mix modeling vendor before you sign** — `mmm-vendor-questions` — Target: "criteria for selecting marketing mix software" — Added 2026-11-03 (off-queue, trend-driven: no pending queue entries; GSC shows vendor-stage MMM queries such as "criteria for selecting marketing mix software" and "how long does it take to implement a marketing mix modeling vendor" with impressions and zero clicks).
 - [x] **Letting a model move money: guardrails for automated budget changes from MMM** — `mmm-automated-budget-changes` — Target: "automated budget changes from mmm" — Added 2026-11-13 (queue health; GSC query at position 10.2 with no answer; follows mmm-results-budget-decisions).
 - [x] **When attribution, incrementality and MMM disagree: how to cross-check them** — `measurement-models-disagree` — Target: "attribution vs mmm vs incrementality" — Added 2026-11-13 (queue health; IAB State of Data 2026 via MarTech: three in four marketers say these methods fall short, advice is to cross-reference them).
-- [ ] **How to track form leads in GA4 for UK and Irish businesses** — `ga4-form-lead-tracking` — Target: "track form submissions ga4" — Added 2026-11-20 (queue health; approved by Antonio 19 Nov via the 02b AEO prompt check: AI tools cite other sites for GA4 form or lead tracking; covers the generate_lead key event, the GTM success trigger and the consent banner effect on counts. Extend beyond the FAQ answer in ga4-event-naming, link to it)
 - [x] **Sending HubSpot deals back to Google Ads as offline conversions** — `hubspot-offline-conversions-google-ads` — Target: "hubspot offline conversions google ads" — Added 2026-11-20 (queue health; approved by Antonio 19 Nov via the 02b AEO prompt check: no article of ours mentions offline conversions; Google moved offline imports to the Data Manager API on 15 June 2026)
 
 ## Automation & AI
@@ -98,6 +97,12 @@ Mark `[x]` when written and committed. Add new topics at the bottom of each sect
 - [x] **Bing AI Performance report: what it shows and how to use it** — `bing-ai-performance-report` — Target: "bing ai performance report" — Added 2026-11-05 (queue health; Bing's own Feb 2026 public preview, the only first-party citation data; no article covers it).
 - [x] **Branded search as a signal of AI search influence** — `branded-search-ai-influence` — Target: "branded search ai overviews" — Added 2026-11-05 (queue health; zero-click AI answers push influence into branded and direct traffic; follows the AI search reporting post).
 - [x] **YouTube as an AI visibility lever for B2B brands** — `youtube-ai-visibility` — Target: "youtube ai search visibility" — Added 2026-11-13 (queue health; Ahrefs 75K-brand study: YouTube mentions had the strongest correlation with AI visibility, about 0.737).
+
+---
+
+## Dropped (never build, never re-add)
+
+- `ga4-form-lead-tracking` (How to track form leads in GA4, Target: "track form submissions ga4"): dropped by Antonio, 7 Dec 2026.
 
 ---
 
