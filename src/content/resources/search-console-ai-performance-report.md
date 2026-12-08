@@ -3,24 +3,24 @@ title: "What Google's New AI Performance Report in Search Console Actually Shows
 slug: "search-console-ai-performance-report"
 description: "Google's generative AI performance report reached every Search Console property in August 2026. Here's what it tracks, what it leaves out, and how to read it without overstating what you know."
 metaTitle: "AI Performance Report in Search Console | Caruso Martech"
-metaDescription: "Google's new Search Console AI report shows impressions in AI Overviews and AI Mode, but no clicks or queries. Here's how to actually use it."
+metaDescription: "Google's new Search Console AI report shows impressions and clicks in AI Overviews and AI Mode, but no exact queries. Here's how to use it."
 date: "2026-10-20"
-lastUpdated: "2026-10-20"
+lastUpdated: "2026-12-08"
 category: "AI Search & Experience"
 tags: "ai overviews, search console, ai search visibility, aeo"
 ---
 
-Google now gives every Search Console property a dedicated report on how often its pages show up inside AI Overviews and AI Mode. Most site owners I talk to opened it, saw an impressions number, and assumed they finally had a real measurement tool. The report only shows half the picture: it confirms that Google is pulling your content into its AI layer, without telling you whether that visibility sends anyone to your site.
+Google now gives every Search Console property a dedicated report on how often its pages show up inside AI Overviews and AI Mode. Most site owners I talk to opened it, saw an impressions number, and assumed they finally had a real measurement tool. The report only shows part of the picture: it confirms that Google is pulling your content into its AI layer and, since December 1, 2026, how many clicks that sends to your site, without telling you what those visits are worth.
 
-That gap matters more now than it would have a year ago. In [McKinsey's research](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/new-front-door-to-the-internet-winning-in-the-age-of-ai-search), 44 percent of AI search users named it their primary source for buying decisions, ahead of traditional search at 31 percent. A report that only counts impressions, in a channel that large, can flatter a number that leadership is already inclined to over-read.
+That gap matters more now than it would have a year ago. In [McKinsey's research](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/new-front-door-to-the-internet-winning-in-the-age-of-ai-search), 44 percent of AI search users named it their primary source for buying decisions, ahead of traditional search at 31 percent. An impressions count read on its own, in a channel that large, can flatter a number that leadership is already inclined to over-read.
 
 ## Quick answer: what does the Search Console AI performance report actually track?
 
-- It shows impressions, meaning how often a link to your site appeared inside an AI Overview or AI Mode, broken down by page, country, device, and date.
-- It does not include clicks, click-through rate, or the search queries that triggered the appearance, per Google's own [help documentation](https://support.google.com/webmasters/answer/16984139).
+- It shows impressions, meaning how often a link to your site appeared inside an AI Overview or AI Mode, plus clicks and click-through rate, which [Google added](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) on December 1, 2026. All three are broken down by page, country, device, and date.
+- It does not include the search queries that triggered the appearance, per Google's own [help documentation](https://support.google.com/webmasters/answer/16984139).
 - AI Overviews and AI Mode sit together in one report, so a spike could come from either surface.
 - Generative AI features in Discover get their own separate report, which [Search Engine Journal](https://www.searchenginejournal.com/google-search-console-ai-reports-rolled-out-worldwide/587836/) covered when both reached all sites worldwide on August 31, 2026.
-- Third-party click studies still have to fill the gap this report leaves, since Google has not committed to a timeline for adding more metrics.
+- Grouped query data is arriving in a different place, the Search Console Insights report, where Google is rolling out AI query groups to a subset of properties first.
 
 ## Why this rolled out now
 
@@ -32,7 +32,7 @@ The timing also lines up with Google restructuring paid search around the same A
 
 ## What the report actually shows you
 
-The report sits alongside the standard Search and Discover reports under Performance in Search Console. It counts impressions for any page whose link appeared inside a generative AI feature, broken out by page, country, device, and date, making it the first native signal Google has given site owners about their presence inside AI-generated answers.
+The report sits alongside the standard Search and Discover reports under Performance in Search Console. It counts impressions and clicks for any page whose link appeared inside a generative AI feature, broken out by page, country, device, and date, making it the first native signal Google has given site owners about their presence inside AI-generated answers.
 
 Before this report, most of what I tracked came from indirect signals. A page ranking at position one with an unusually low click-through rate was one clue, and manual testing of target queries against AI Overviews was another. Those signals still matter for spotting where AI answers pull from your content, and this report now adds a confirmed number underneath them.
 
@@ -40,15 +40,15 @@ That number moves fast, too. A page can go from zero AI impressions to several h
 
 ## What it deliberately leaves out
 
-The report tracks impressions only, with no clicks, no click-through rate, and no query-level detail, a limitation Google states directly in its [Search Console documentation](https://support.google.com/webmasters/answer/16984139). It also groups AI Overviews and AI Mode together, so you cannot tell which surface drove a change in the numbers.
+The report has no query-level detail: its [Search Console documentation](https://support.google.com/webmasters/answer/16984139) lists pages, countries, dates, and devices as the only dimensions. Google says it [cannot expose](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) individual AI queries and still meet its privacy standards. The report also groups AI Overviews and AI Mode together, so you cannot tell which surface drove a change in the numbers.
 
 An impression spike alone tells a leadership team very little. It cannot confirm whether your brand is earning a citation with a live link, appearing as an unlinked mention, or being summarized with no attribution at all, the distinction I cover in [citations vs mentions](/insights/ai-citations-vs-mentions). For that, you still need query-level testing or a dedicated citation-tracking tool sitting alongside this report.
 
-This is the same reporting hole I described in the [attribution gap](/insights/ai-search-attribution-gap) that AI search opened up well before this feature existed. A first-party impressions count narrows that hole slightly, while the deeper question of what AI visibility is worth in revenue terms stays open. Setting that expectation with leadership now saves a harder conversation later.
+This is the same reporting hole I described in the [attribution gap](/insights/ai-search-attribution-gap) that AI search opened up well before this feature existed. A first-party count of impressions and clicks narrows that hole, while the deeper question of what AI visibility is worth in revenue terms stays open. Setting that expectation with leadership now saves a harder conversation later.
 
 ## Why the click gap matters for your reporting
 
-Clicks on AI Overview results are already scarce, so an impressions-only report risks making a shrinking channel look bigger than it is. [Ahrefs](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update) found that when an AI Overview is present, the top-ranking page sees a 58 percent lower average click-through rate, based on December 2025 data.
+Clicks on AI Overview results are already scarce, so reporting impressions alone risks making a shrinking channel look bigger than it is. [Ahrefs](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update) found that when an AI Overview is present, the top-ranking page sees a 58 percent lower average click-through rate, based on December 2025 data.
 
 Pew Research Center's study of roughly 69,000 Google searches found users clicked a traditional result in just 8 percent of visits where an AI summary appeared, against 15 percent when no summary showed up, per [Pew Research Center](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/). Clicks on the summary's own source links were rarer still, at just 1 percent of those visits.
 

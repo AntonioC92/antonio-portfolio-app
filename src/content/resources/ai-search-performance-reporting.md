@@ -5,7 +5,7 @@ description: "Leadership wants to know whether AI search is worth the money. Her
 metaTitle: "How to Report AI Search Performance | Caruso Martech"
 metaDescription: "A one-page structure for reporting AI search to leadership: which five numbers to combine, where each comes from, and how to tie visibility to pipeline."
 date: "2026-11-04"
-lastUpdated: "2026-11-27"
+lastUpdated: "2026-12-08"
 category: "AI Search & Experience"
 tags: "AI search reporting, AI visibility, AI Overviews, executive reporting, GEO"
 ---
@@ -44,7 +44,7 @@ Each number gets a trend line covering the last six months and one sentence of i
 
 Each of the five numbers has a specific source, and naming it on the report builds trust. Referral sessions and conversions come from GA4, pipeline from your CRM, AI Overview impressions from Search Console, citations from Bing Webmaster Tools, and competitor citation share from a prompt-tracking tool.
 
-Google's generative [AI report](https://support.google.com/webmasters/answer/16984139) in Search Console shows how often links to your site appear in AI Overviews and AI Mode. It reports impressions only, as I covered in my breakdown of the [Search Console](/insights/search-console-ai-performance-report) report.
+Google's generative [AI report](https://support.google.com/webmasters/answer/16984139) in Search Console shows how often links to your site appear in AI Overviews and AI Mode. Since December 1, 2026 it also [reports clicks](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) and average click-through rate, next to the impressions I covered in my breakdown of the [Search Console](/insights/search-console-ai-performance-report) report.
 
 Bing covers the citation side. Its [AI Performance](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/) report, in public preview since February 2026, counts how often Copilot and Bing's AI summaries cite your pages and which grounding queries led to them.
 
@@ -69,7 +69,7 @@ Step 4 covers influence that never shows up as a click, a gap I described in my 
 
 Every AI search report should end with a short, honest list of what the data cannot show yet. Leadership trusts a report more when it names its limits, and naming them early stops the numbers being over-read in the budget meeting.
 
-Three gaps apply to almost every business right now. Google's report shows no clicks, click-through rate or queries, according to [Supermetrics](https://supermetrics.com/blog/measure-ai-search-visibility). Bing describes its grounding queries as a sample of overall citation activity, and citation trackers check a fixed set of prompts that may miss how your buyers actually phrase their questions.
+Three gaps apply to almost every business right now. Google's report shows clicks and click-through rate without the individual queries behind them, which [Google](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) says it cannot expose for privacy reasons. Bing describes its grounding queries as a sample of overall citation activity, and citation trackers check a fixed set of prompts that may miss how your buyers actually phrase their questions.
 
 Pair each gap with what you are doing about it, so the list reads as a plan for the next quarter. "We track 50 buyer prompts monthly" or "we compare branded search before and after content changes" turns a limitation into a measurement plan.
 
@@ -99,4 +99,4 @@ Monthly, on one page, with a quarterly strategy review. Monthly keeps leadership
 
 ### Can you measure revenue from AI search?
 
-Partly. Separate AI referral traffic in GA4, tie each AI-referred conversion to a CRM record so pipeline can be summed, and track branded search alongside. Google's report shows impressions only, with no clicks or queries, so part of the influence stays approximate.
+Partly. Separate AI referral traffic in GA4, tie each AI-referred conversion to a CRM record so pipeline can be summed, and track branded search alongside. Google's report shows impressions and clicks without individual queries, and some buyers never click, so part of the influence stays approximate.
