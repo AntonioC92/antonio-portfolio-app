@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Layout } from '../components/Layout/Layout';
 import { Seo } from '../components/Seo';
+import { useHydrated } from '../hooks/useHydrated';
 import { resourceCategories, resources } from '../content/resources';
 import {
   CategorySelect,
@@ -34,9 +35,12 @@ export function InsightsPage(): JSX.Element {
   const categoryParam = searchParams.get('category');
   const hasValidCategory = !!categoryParam && resourceCategories.includes(categoryParam as (typeof resourceCategories)[number]);
 
-  const [selectedCategory, setSelectedCategory] = useState<string>(
-    hasValidCategory ? categoryParam! : 'All'
-  );
+  // The prerendered page has no query string, so ?category= applies only
+  // once hydration is done. A category picked by the visitor wins over it.
+  const hydrated = useHydrated();
+  const [pickedCategory, setSelectedCategory] = useState<string | null>(null);
+  const selectedCategory =
+    pickedCategory ?? (hydrated && hasValidCategory ? categoryParam! : 'All');
   const [searchTerm, setSearchTerm] = useState('');
 
   const filteredResources = useMemo(() => {

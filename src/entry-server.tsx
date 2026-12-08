@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router-dom';
 import { Navigate, Route, Routes } from 'react-router-dom';
@@ -31,18 +32,21 @@ export function render(url: string): {
         <HelmetProvider context={helmetContext}>
           <StaticRouter location={url}>
             <GlobalStyles />
-            <Routes>
-              <Route path="/" element={<LandingPage />} />
-              <Route path="/work" element={<WorkPage />} />
-              <Route path="/services" element={<ServicesPage />} />
-              <Route path="/about" element={<AboutPage />} />
-              <Route path="/insights" element={<InsightsPage />} />
-              <Route path="/insights/:slug" element={<ResourceDetailPage />} />
-              <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-              <Route path="/fractional-cmo" element={<Navigate to="/" replace />} />
-              <Route path="/contact" element={<ContactPage />} />
-              <Route path="/book" element={<BookPage />} />
-            </Routes>
+            {/* Must mirror main.tsx: hydration fails without this boundary. */}
+            <Suspense fallback={null}>
+              <Routes>
+                <Route path="/" element={<LandingPage />} />
+                <Route path="/work" element={<WorkPage />} />
+                <Route path="/services" element={<ServicesPage />} />
+                <Route path="/about" element={<AboutPage />} />
+                <Route path="/insights" element={<InsightsPage />} />
+                <Route path="/insights/:slug" element={<ResourceDetailPage />} />
+                <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+                <Route path="/fractional-cmo" element={<Navigate to="/" replace />} />
+                <Route path="/contact" element={<ContactPage />} />
+                <Route path="/book" element={<BookPage />} />
+              </Routes>
+            </Suspense>
           </StaticRouter>
         </HelmetProvider>
       )
