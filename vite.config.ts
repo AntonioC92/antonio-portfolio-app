@@ -2,7 +2,32 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig(({ isSsrBuild }) => ({
-  plugins: [react()],
+  plugins: [
+    react({
+      babel: {
+        plugins: [
+          [
+            // Gives every styled component an ID based on its file. Without
+            // it, styled-components numbers them in load order, which differs
+            // between the prerender bundle and the lazy-loaded client chunks,
+            // so class names in the prerendered HTML would not match.
+            'babel-plugin-styled-components',
+            {
+              ssr: true,
+              displayName: false,
+              fileName: false,
+              minify: false,
+              transpileTemplateLiterals: false,
+            },
+          ],
+        ],
+      },
+    }),
+  ],
+  define: {
+    // The footer year the prerendered HTML was built with (see Footer).
+    __BUILD_YEAR__: JSON.stringify(new Date().getFullYear()),
+  },
   ssr: {
     // react-helmet-async is CommonJS; bundling it into the SSR output
     // avoids Node.js ESM named-export errors during prerender.

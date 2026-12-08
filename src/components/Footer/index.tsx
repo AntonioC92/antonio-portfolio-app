@@ -16,11 +16,13 @@ import {
   StyledSocialIconContainer,
   StyledTitle,
 } from './styles';
+import { useHydrated } from '../../hooks/useHydrated';
 import scroll from '../../assets/scroll.svg';
 import linkedin from '../../assets/socials/linkedin.svg';
 
 export function Footer(): JSX.Element {
   const [visible, setVisible] = useState(false);
+  const year = useHydrated() ? new Date().getFullYear() : __BUILD_YEAR__;
 
   const toggleVisible = () => {
     const scrolled = document.documentElement.scrollTop;
@@ -103,7 +105,7 @@ export function Footer(): JSX.Element {
               opacity: 0.8,
             }}
           >
-            © {new Date().getFullYear()} Caruso Martech. All Rights Reserved.
+            © {year} Caruso Martech. All Rights Reserved.
           </div>
 
           <StyledScrollToTop
