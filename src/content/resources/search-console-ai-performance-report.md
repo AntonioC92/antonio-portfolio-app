@@ -40,7 +40,7 @@ That number moves fast, too. A page can go from zero AI impressions to several h
 
 ## What it deliberately leaves out
 
-The report has no query-level detail: its [Search Console documentation](https://support.google.com/webmasters/answer/16984139) lists pages, countries, dates, and devices as the only dimensions. Google says it [cannot expose](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) individual AI queries and still meet its privacy standards. It also groups AI Overviews and AI Mode together, so you cannot tell which surface drove a change in the numbers.
+The report has no query-level detail: its [Search Console documentation](https://support.google.com/webmasters/answer/16984139) lists pages, countries, dates, and devices as the only dimensions. Google says it [cannot expose](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) individual AI queries and still meet its privacy standards. The report also groups AI Overviews and AI Mode together, so you cannot tell which surface drove a change in the numbers.
 
 An impression spike alone tells a leadership team very little. It cannot confirm whether your brand is earning a citation with a live link, appearing as an unlinked mention, or being summarized with no attribution at all, the distinction I cover in [citations vs mentions](/insights/ai-citations-vs-mentions). For that, you still need query-level testing or a dedicated citation-tracking tool sitting alongside this report.
 
